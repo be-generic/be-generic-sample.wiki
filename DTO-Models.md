@@ -13,3 +13,6 @@ VALUES (N'f6b6a7ca-8ecc-4aa9-9c50-095fe467e971', N'employee-absence', N'Employee
        (N'7faab2cb-8157-4689-980b-865b3e9850c9', N'absence-category', N'AbsenceCategory', NULL, NULL)
 ```
 
+> ℹ **Note** ℹ
+>
+> If ControllerName column is _NULL_, no API will be exposed for this Entity, but it can still be used as related object in other Entity Properties. For example, in our case we have Manager and EmployeeBasicData, that use Employee table as a source, but only display a subset of properties. They don't have an endpoint where users could perform CRUD operations on them, but will be referenced in Employee (Manager) and EmployeeAbsence (EmployeeBasicData).
