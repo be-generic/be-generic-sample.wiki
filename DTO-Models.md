@@ -16,3 +16,7 @@ VALUES (N'f6b6a7ca-8ecc-4aa9-9c50-095fe467e971', N'employee-absence', N'Employee
 > ℹ **Note** ℹ
 >
 > If ControllerName column is _NULL_, no API will be exposed for this Entity, but it can still be used as related object in other Entity Properties. For example, in our case we have Manager and EmployeeBasicData, that use Employee table as a source, but only display a subset of properties. They don't have an endpoint where users could perform CRUD operations on them, but will be referenced in Employee (Manager) and EmployeeAbsence (EmployeeBasicData).
+
+> ⚠ **Warning** ⚠
+>
+> SoftDeleteColumn is not fully tested yet and may cause problems. As a workaround, [Filter JSON Object](https://github.com/be-generic/be-generic/wiki/Filter-JSON-Object) can and should be used.
