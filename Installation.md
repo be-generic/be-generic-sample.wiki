@@ -21,4 +21,14 @@ We did this by doing the following in Visual Studio while the solution was opene
  - When comparison finished, we pressed button **Update** to add new schema elements to the empty database
  - At the end, we copied the contents of the file **FillSampleData.sql** within "BeGeneric Database" project and ran it in SQL editor of our choice (SQL Server Management Studio) while it was connected to the new database
 
-With this, we prepare the initial solution to be ready for development.
+After completing the two main parts, we created our custom data structure in dbo schema, like we would normally do (schema can be changed to any other name, if you desire so). Our data contained the following tables:
+ - AbsenceCategory: Code list of absence category types
+ - Employee: List of employees
+ - Department: List of departments
+ - Document: All uploaded documents
+ - Job: Code list of jobs
+ - EmployeeAbsence: List of absences employees (many-to-many relationship between employee and absence category)
+ - EmployeeAbsenceDocument: List of absence-related documents
+ - EmployeeDocument: List of employee-related documents
+ - EmployeeJobHistory: List of jobs that the employees had in past
+ - EmployeeSalary: List of employee salaries
