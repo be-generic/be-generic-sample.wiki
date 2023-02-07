@@ -3,5 +3,5 @@ This HR Edition Code Base Sample is a sample of [Be-Generic Code Base](https://g
 
 ### Table of Contents
  - **[Preparation and Installation](https://github.com/be-generic/be-generic-sample/wiki/Installation)**
- - TBD: **[Setup of DTO Models](https://github.com/be-generic/be-generic-sample/wiki/Dto-Models)**
+ - **[Setup of DTO Models](https://github.com/be-generic/be-generic-sample/wiki/Dto-Models)**
  - TBD: **[Setup of Security](https://github.com/be-generic/be-generic-sample/wiki/Security)**
